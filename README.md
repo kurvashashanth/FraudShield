@@ -49,10 +49,4 @@ FraudShield is a machine learning-based financial fraud detection system designe
 
 An intelligent fraud detection application that identifies suspicious transactions, analyzes fraud patterns, and provides understandable predictions to support financial risk monitoring.
 
-## 📌 Project Status
 
-🚧 Planned — Development will begin soon.
-
----
-
-**Developed as part of an AI & Data Science Project Portfolio.**
